@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T14:54:43.785Z",
-  "lastSuccessAt": "2026-12-10T14:54:43.785Z",
-  "generationId": "f204e8cff70e4be5bc86654a66b6083c080f8d800441e96e267fbddc89b610b9",
+  "generatedAt": "2026-12-11T15:55:07.993Z",
+  "lastSuccessAt": "2026-12-11T15:55:07.993Z",
+  "generationId": "b6b52e17e2fe86321203e6ca2bc7a3753077a60eb73481e64382f790e6948517",
   "files": {
     "data/catalog.json": {
-      "bytes": 3804628,
-      "sha256": "f97a16854a3732c2f6c70b62453486946399af04befe2245b97f67dacab65e4a"
+      "bytes": 3743347,
+      "sha256": "0ece121587e86bc19a6632da38b2194b00e377ff9c97aa64ffec15e28985c3ed"
     },
     "data/receipt.json": {
       "bytes": 551,
-      "sha256": "db36dbf184a7df329dce6116cb4401101402a1204b6b856b2a89a9fe1a08adae"
+      "sha256": "7f4c8fc28facd60abad558fd9a4012c42d7421eca57e92b1034ba1e2f0d77b8f"
     }
   }
 }
