@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T07:11:13.914Z",
-  "lastSuccessAt": "2026-12-25T07:11:13.914Z",
+  "generatedAt": "2026-12-26T06:51:30.598Z",
+  "lastSuccessAt": "2026-12-26T06:51:30.598Z",
   "status": "partial",
   "scheduler": {
     "kind": "github_actions",
     "event": "schedule",
-    "runId": "51745226452",
+    "runId": "51911659138",
     "timeZone": "Asia/Kuala_Lumpur",
     "localTime": "09:00",
     "cronUtc": "0 1 * * *"
@@ -15,7 +15,7 @@
     "models": "partial",
     "projects": "ok",
     "showcases": "ok",
-    "aiEra": "ok"
+    "aiEra": "partial"
   },
   "costPolicyZh": "只读公开资料，不调用付费推理、不自动购买或更改订阅。"
 }
